@@ -11,7 +11,7 @@
 }:
 
 let
-  version = "0.23.0";
+  version = "0.24.0";
 in
 stdenvNoCC.mkDerivation {
   pname = "ed-up";
@@ -20,7 +20,7 @@ stdenvNoCC.mkDerivation {
   # Windows binary release: ED-UP is built with Visual Studio, not buildable here.
   src = fetchurl {
     url = "https://github.com/characterecho-sean/ed-unofficial-patch/releases/download/v${version}/ed-up-core-${version}.zip";
-    hash = "sha256-yNkxJoYkAp2ufKVkFwSLKzmcbOh49e2W+4+6GC5DSos=";
+    hash = "sha256-tvTRaq1im5UYpjdKUMjhUlCT95ScYdOi2sFMIovKVJ4=";
   };
 
   nativeBuildInputs = [
